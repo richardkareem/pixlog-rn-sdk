@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / React Native / TypeScript
+node_modules/
+lib/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.eslintcache
+
+# Metro / React Native CLI
+.metro-health-check*
+
+# IDE / Editors
+.idea/
+.vscode/
+.settings/
+*.iml
+*.ipr
+*.iws
+*.swp
+*~
+
+# Android / Gradle
+.gradle/
+android/.gradle/
+build/
+**/build/
+local.properties
+android/local.properties
+.cxx/
+android/.cxx/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+*.keystore
+*.jks
+google-services.json
